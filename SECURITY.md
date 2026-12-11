@@ -6,8 +6,7 @@ your model provider. Report vulnerabilities privately. Do not report them in pub
 ## Report a vulnerability
 
 Use [GitHub private vulnerability reporting](https://github.com/globalmpc/open-agent-harness/security/advisories/new).
-If you can't use it, email aero@must.company and zaffreblue@must.company with "Open Agent security" in the
-subject.
+If you can't use it, open an issue asking for a private contact. Do not include details of the vulnerability.
 
 Include the affected service (`collector`, `hermes`, a plugin, the database setup), steps to reproduce,
 and the impact. Leave out real tokens, session strings and private team messages.

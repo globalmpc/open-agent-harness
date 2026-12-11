@@ -21,7 +21,7 @@ Built on [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 Ask in Slack. Open Agent answers from Slack and Telegram history, plus Jira, GitHub, and Notion if connected.
 It cites sources and tells proposals apart from decisions.
 
-https://github.com/user-attachments/assets/95bac865-b353-4ef2-b027-3383b1c467c8
+▶ [Watch the 35-second intro video](docs/readme-intro.mp4)
 
 ## Quick start
 
@@ -362,8 +362,11 @@ what we promise never to close.
 
 ## Credits and license
 
-- Built by Abhijit Rao ([@must-aero](https://github.com/must-aero)) and Yashal Nawid
-  ([@must-zaffreblue](https://github.com/must-zaffreblue)) at MUST Company.
+- Built by the Open Agent maintainers, see [GOVERNANCE.md](GOVERNANCE.md).
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) by Nous Research (MIT), git submodule.
 - `hermes/plugins/jev-skill-router` by DoGMaTiiC (MIT), vendored with small changes.
 - Everything else: MIT, see [LICENSE](LICENSE).
+
+---
+
+Maintained by [Global MPC (Mineral Project Coin)](https://globalmpc.tech). Official site: https://globalmpc.tech
