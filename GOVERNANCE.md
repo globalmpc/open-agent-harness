@@ -1,16 +1,12 @@
 # Governance
 
-Open Agent Harness is maintained by [MUST Company](https://github.com/globalmpc) and released
+Open Agent Harness is maintained by its two lead maintainers and released
 under the [MIT License](LICENSE).
 
 ## Maintainers
 
-| Maintainer | Role |
-|---|---|
-| Abhijit Rao ([@must-aero](https://github.com/must-aero)) | Lead maintainer: reviews, releases, security reports |
-| Yashal Nawid ([@must-zaffreblue](https://github.com/must-zaffreblue)) | Lead maintainer: reviews, releases, security reports |
-
-Both maintainers built Open Agent together and share every responsibility equally.
+Open Agent has two lead maintainers. Both built Open Agent together and share every responsibility
+equally: reviews, releases and security reports.
 
 ## What we commit to
 
@@ -35,8 +31,8 @@ The maintainers are accountable for these promises.
 5. If we ever change what we publish here, we will announce it in an issue at least 30 days before it
    takes effect, with the reasons.
 
-MUST Company may sell setup, customization and support services for Open Agent. Those services do not
-change what is published here.
+The maintainers or their employer may sell setup, customization and support services for Open Agent.
+Those services do not change what is published here.
 
 ## Decisions
 
